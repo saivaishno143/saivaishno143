@@ -5,7 +5,7 @@
 DevOps Engineer at Servion Global Solutions with 2+ years of hands-on work on AWS infrastructure, Kubernetes (Amazon EKS), and CI/CD. I build infrastructure with Terraform, ship it through pipelines and GitOps, and keep it observable with Prometheus, Grafana, and centralized logging. Based in Hyderabad, India.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vaishno--allada-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishno-allada/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-saivaishno143.github.io-24292F?style=flat-square&logo=githubpages&logoColor=white)](https://saivaishno143.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-saivaishno143.github.io-24292F?style=flat-square&logo=github&logoColor=white)](https://saivaishno143.github.io/)
 
 ---
 
@@ -39,7 +39,7 @@ DevOps Engineer at Servion Global Solutions with 2+ years of hands-on work on AW
 |---|---|
 | [**gitops-eks-platform**](https://github.com/saivaishno143/gitops-eks-platform) | Terraform modules for a multi-AZ VPC and EKS, Helm, Argo CD app-of-apps with dev → prod promotion, Prometheus/Grafana alerting, Fluent Bit → CloudWatch, GitHub Actions with AWS OIDC |
 | [**devsecops-cicd-k8s**](https://github.com/saivaishno143/devsecops-cicd-k8s) | GitHub Actions reusable workflows with SonarQube, gitleaks, bandit and Trivy as release gates, SBOM, Helm deploy to EKS with approval for production |
-| [**actions-journey**](https://github.com/saivaishno143/actions-journey) | 21 GitHub Actions workflows covering matrices, environments and gated deploys, secrets, artifacts and releases |
+| [**actions-journey**](https://github.com/saivaishno143/actions-journey) | 21 GitHub Actions workflows and 2 composite actions: matrices, caching, artifacts, reusable workflows with inputs and secrets, branch-gated deploys, SHA-pinned actions |
 | [**GithubActions-Demo**](https://github.com/saivaishno143/GithubActions-Demo) | Flask app with a Dockerfile: image build and push to Docker Hub (branch, SHA and `latest` tags), a Python 3.9–3.12 lint matrix, GitHub Pages deployment, and a self-hosted runner deploy job |
 
 ### Certifications
